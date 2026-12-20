@@ -1,8 +1,8 @@
-# The Grape Made It
+# The Dog's Height
 
-I can't come in. I've pulled my groin trying to stop a grape rolling under the fridge. The grape made it.
+I can't come in. I bent down to pet the dog, my back locked, and now I'm just the dog's height.
 
-**105 characters**, excluding the single trailing newline.
+**95 characters**, excluding the single trailing newline.
 
 A make.fun entry for **One Line: The Funniest Excuse for Calling in Sick**.
 
@@ -12,7 +12,7 @@ A make.fun entry for **One Line: The Funniest Excuse for Calling in Sick**.
 
 ## Approach
 
-The employee admits to a humiliating injury over one tiny household emergency. The final sentence gives the grape a victory. The line was selected from 64 drafts across eight angles, scored on immediate laugh, visual specificity, originality, and delivery to a boss, then polished through eight wording variants. These were local editorial comparisons.
+The employee's back locks while petting the dog, turning an ordinary affectionate gesture into a humiliating change of height. After 64 initial drafts, two external reviews supplied further challengers. A final local tournament compared 36 lines and seven wording variants; the winner combines a credible injury with a visual punch at the end. These were editorial comparisons, not official competition results.
 
 ## Run
 
@@ -22,13 +22,13 @@ Python 3, standard library only. From this repository:
 python3 main.py
 ```
 
-Writes UTF-8 text to `/output/entry.txt` with exactly one trailing LF. The output directory is created if needed. To choose a writable directory:
+Writes UTF-8 text to `/output/entry.txt` with exactly one trailing LF. The output directory is created if needed; a blank `OUTPUT_DIR` override is rejected. To choose a writable directory:
 
 ```sh
 OUTPUT_DIR=./out python3 main.py
 ```
 
-The program validates that the excuse is nonblank, occupies one line, and contains at most 160 characters before writing. The output is deterministic and requires no dependencies or network access.
+The program validates that the excuse is nonblank, occupies one line, contains at most 160 characters, and has no control characters or surrogate code points before writing. The output is deterministic and requires no dependencies or network access.
 
 ## License
 
